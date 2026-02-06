@@ -1,6 +1,9 @@
 substitutions:
   _PAYMENT_RECIPIENT: '0xc9E64046f352C5e8C5cE9B3f3842b73ecc48917b'
 
+options:
+  logging: CLOUD_LOGGING_ONLY
+
 steps:
   - name: 'gcr.io/cloud-builders/docker'
     args: ['build', '-t', 'gcr.io/$PROJECT_ID/x402-for-agents:$SHORT_SHA', '.']
