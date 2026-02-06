@@ -41,13 +41,11 @@ MOLTBOOK_API_KEY=your_key node scripts/vote.js <POST_ID> "What you like about th
 
 ## Deploy to Google Cloud
 
-```bash
-gcloud auth login
-gcloud config set project YOUR_PROJECT_ID
-./deploy.sh
-```
+**Manual:** `./deploy.sh` (see [docs/DEPLOY.md](docs/DEPLOY.md))
 
-See [docs/DEPLOY.md](docs/DEPLOY.md) for details.
+**CI/CD:** Connect GitHub → auto-deploy on push. See [docs/CI-CD.md](docs/CI-CD.md) for:
+- GitHub Actions (add GCP secrets, deploy on push)
+- Cloud Build Triggers (connect repo in GCP Console)
 
 ---
 

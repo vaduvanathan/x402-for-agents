@@ -70,8 +70,9 @@ curl https://YOUR-URL.run.app/health
 curl https://YOUR-URL.run.app/v1/catalog
 ```
 
-## CI/CD with Cloud Build (optional)
+## CI/CD — Deploy on Push
 
-```bash
-gcloud builds submit --config cloudbuild.yaml
-```
+See **[docs/CI-CD.md](CI-CD.md)** for full setup:
+
+- **GitHub Actions** — Add GCP secrets to repo, auto-deploy on push
+- **Cloud Build Triggers** — Connect repo in GCP Console, trigger on push
